@@ -240,8 +240,9 @@ footer{border-top:1px solid var(--border)}
   .handoffs li{grid-template-columns:1fr;gap:0.4rem}
   .panel.wide .prose{grid-template-columns:1fr;gap:0.8rem}
   .panel{gap:1.4rem}
-  .tabs{display:flex;width:100%}
-  .tab{flex:1;padding:0 0.6rem}
+  .tabs{display:flex;width:100%;overflow-x:auto;scrollbar-width:none}
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{flex:1 0 auto;padding:0 0.9rem;white-space:nowrap}
   .feature{gap:1.5rem}
   .strip img{height:340px}
   .cols{gap:1.8rem}
