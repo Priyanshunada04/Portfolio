@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="dark">
+<title>Flow Safe · Why this number | Flow prototype</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#5B9BFF;text-decoration:none}a:hover{color:#8AB8FF}
+</style>
+<style>
+.pbar{position:sticky;top:0;z-index:50;display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1rem;padding:.55rem 1rem;background:#050505;color:#b4b4c0;border-bottom:1px solid #24242b;font:500 13px/1.4 system-ui,-apple-system,sans-serif}
+.pbar a{color:#f2f2f2;text-decoration:none;min-height:32px;display:inline-flex;align-items:center}
+.pbar a:hover{color:#cdff50}.pbar a:focus-visible{outline:2px solid #cdff50;outline-offset:2px;border-radius:4px}
+.pbar .sp{margin-left:auto}
+.pframe{margin:24px auto 40px;width:393px;border-radius:44px;overflow:hidden;box-shadow:0 30px 80px -30px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.08)}
+.pwide{min-width:0}
+@media (max-width:420px){.pframe{margin:0 auto;border-radius:0;box-shadow:none;zoom:calc(100vw / 393px)}}
+body{background:#111}</style>
+</head>
+<body>
+<nav class="pbar" aria-label="Prototype"><a href="../">← Flow case study</a><a href="./">All screens</a><span class="sp">Flow concept prototype · synthetic people and amounts</span></nav>
+<div class="pframe">
+<div style="width: 393px; height: 852px; position: relative; overflow: hidden; background: #05080F; color: #EEF1F7; font-family: Inter, system-ui, sans-serif; box-sizing: border-box">
+
+<div style="position: absolute; left: 0; right: 0; bottom: 0; top: 64px; background: #0F1729; border-radius: 26px 26px 0 0; padding: 10px 18px 0; display: flex; flex-direction: column; box-sizing: border-box">
+<div style="width: 36px; height: 5px; border-radius: 3px; background: #2A3550; align-self: center"></div>
+<div style="display: flex; align-items: center; justify-content: space-between; margin: 12px 0 4px">
+<h1 style="margin: 0; font-size: 20px; font-weight: 700">Why $27 today</h1>
+<a href="safehome.html" style="font-size: 16px; font-weight: 600; min-height: 44px; display: flex; align-items: center">Done</a>
+</div>
+<p style="margin: 0 0 16px; font-size: 14px; line-height: 1.5; color: #A3ACC0">Here's the math. Every line comes from your linked accounts, and you can correct any of it.</p>
+
+<div style="background: #121A2E; border: 1px solid #1F2A44; border-radius: 16px; overflow: hidden">
+<div style="display: flex; justify-content: space-between; padding: 12px 16px; font-size: 14px"><span>Balance now</span><span style="font-weight: 600">$1,482</span></div>
+<div style="display: flex; justify-content: space-between; padding: 12px 16px; font-size: 14px; border-top: 1px solid #1A2338"><span style="color: #C3CADB">Rent, due Fri</span><span>−$1,150</span></div>
+<div style="display: flex; justify-content: space-between; padding: 12px 16px; font-size: 14px; border-top: 1px solid #1A2338"><span style="color: #C3CADB">Phone + streaming, Sat</span><span>−$90</span></div>
+<div style="display: flex; justify-content: space-between; padding: 12px 16px; font-size: 14px; border-top: 1px solid #1A2338"><span style="color: #C3CADB">Your weekly savings goal</span><span>−$50</span></div>
+<div style="display: flex; justify-content: space-between; padding: 12px 16px; font-size: 14px; border-top: 1px solid #2A3550; background: #0F1626"><span style="font-weight: 600">Left for 7 days</span><span style="font-weight: 700">$192</span></div>
+<div style="display: flex; justify-content: space-between; padding: 12px 16px; font-size: 14px; border-top: 1px solid #1A2338; background: #0F1626"><span style="font-weight: 600; color: #F0B84A">÷ 7 days = safe today</span><span style="font-weight: 700; color: #F0B84A">$27</span></div>
+</div>
+
+<p style="margin: 18px 2px 8px; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #8B95AB; letter-spacing: 0.08em">HOW SURE FLOW IS</p>
+<div style="background: #121A2E; border: 1px solid #1F2A44; border-radius: 16px; padding: 4px 16px">
+<div style="display: flex; align-items: center; gap: 12px; padding: 10px 0">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 10px; font-weight: 600; color: #3DD6B5; background: rgba(43,181,157,0.14); padding: 3px 8px; border-radius: 999px; width: 64px; text-align: center; box-sizing: border-box">HIGH</span>
+<span style="font-size: 13px; color: #C3CADB; line-height: 1.4">Rent and bills: same amount, same day, 6 months running.</span>
+</div>
+<div style="display: flex; align-items: center; gap: 12px; padding: 10px 0; border-top: 1px solid #1A2338">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 10px; font-weight: 600; color: #F0B84A; background: rgba(232,178,63,0.14); padding: 3px 8px; border-radius: 999px; width: 64px; text-align: center; box-sizing: border-box">MEDIUM</span>
+<span style="font-size: 13px; color: #C3CADB; line-height: 1.4">Paycheck date is estimated from your last 3 deposits.</span>
+</div>
+</div>
+
+<p style="margin: 18px 2px 8px; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #8B95AB; letter-spacing: 0.08em">SOMETHING WRONG?</p>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<a href="safehome.html" style="display: flex; align-items: center; justify-content: space-between; min-height: 48px; padding: 0 16px; border-radius: 12px; background: #121A2E; border: 1px solid #1F2A44; color: #EEF1F7; font-size: 15px">Mark a bill as already paid<span style="color: #8B95AB">›</span></a>
+<a href="safehome.html" style="display: flex; align-items: center; justify-content: space-between; min-height: 48px; padding: 0 16px; border-radius: 12px; background: #121A2E; border: 1px solid #1F2A44; color: #EEF1F7; font-size: 15px">Fix my paycheck date<span style="color: #8B95AB">›</span></a>
+<a href="safehome.html" style="display: flex; align-items: center; justify-content: space-between; min-height: 48px; padding: 0 16px; border-radius: 12px; background: #121A2E; border: 1px solid #1F2A44; color: #EEF1F7; font-size: 15px">Leave an account out<span style="color: #8B95AB">›</span></a>
+</div>
+<p style="margin: 14px 2px 0; font-size: 12px; line-height: 1.5; color: #8B95AB">Corrections update the forecast right away and teach Flow for next time.</p>
+
+<div style="flex: 1"></div>
+<div style="height: 5px; width: 134px; border-radius: 3px; background: #E6E9F0; align-self: center; margin: 14px 0 8px"></div>
+</div>
+</div>
+</div>
+</body>
+</html>

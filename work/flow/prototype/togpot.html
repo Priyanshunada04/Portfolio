@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="dark">
+<title>Flow Together · Pot in the chat | Flow prototype</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#5B9BFF;text-decoration:none}a:hover{color:#8AB8FF}
+</style>
+<style>
+.pbar{position:sticky;top:0;z-index:50;display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1rem;padding:.55rem 1rem;background:#050505;color:#b4b4c0;border-bottom:1px solid #24242b;font:500 13px/1.4 system-ui,-apple-system,sans-serif}
+.pbar a{color:#f2f2f2;text-decoration:none;min-height:32px;display:inline-flex;align-items:center}
+.pbar a:hover{color:#cdff50}.pbar a:focus-visible{outline:2px solid #cdff50;outline-offset:2px;border-radius:4px}
+.pbar .sp{margin-left:auto}
+.pframe{margin:24px auto 40px;width:393px;border-radius:44px;overflow:hidden;box-shadow:0 30px 80px -30px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.08)}
+.pwide{min-width:0}
+@media (max-width:420px){.pframe{margin:0 auto;border-radius:0;box-shadow:none;zoom:calc(100vw / 393px)}}
+body{background:#111}</style>
+</head>
+<body>
+<nav class="pbar" aria-label="Prototype"><a href="../">← Flow case study</a><a href="./">All screens</a><span class="sp">Flow concept prototype · synthetic people and amounts</span></nav>
+<div class="pframe">
+<div style="width: 393px; height: 852px; position: relative; overflow: hidden; background: #0A1122; color: #EEF1F7; font-family: Inter, system-ui, sans-serif; display: flex; flex-direction: column; box-sizing: border-box">
+
+<div style="height: 54px; flex-shrink: 0"></div>
+<div style="display: flex; align-items: center; justify-content: space-between; padding: 4px 16px 12px; border-bottom: 1px solid #1B2438">
+<a href="togchat.html" aria-label="Back" style="min-width: 44px; min-height: 44px; display: flex; align-items: center"><svg width="12" height="20" viewBox="0 0 12 20" fill="none" stroke="#5B9BFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2 2 10l8 8"></path></svg></a>
+<span style="font-size: 15px; font-weight: 600">Spring Break</span>
+<span style="min-width: 44px"></span>
+</div>
+
+<div style="flex: 1; padding: 14px 16px 0; display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; text-align: center; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #8B95AB">Jan 3 · 7:05 PM</p>
+<p style="margin: 0; text-align: center; font-size: 12px; color: #A3ACC0">Sarah, Marcus and Alex joined Cabo Spring Break</p>
+<p style="margin: 10px 0 0; text-align: center; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #8B95AB">Today · 9:14 AM</p>
+
+<div style="background: #131C30; border: 1px solid #24304A; border-radius: 20px; overflow: hidden; margin-top: 4px">
+<div style="display: flex; align-items: center; gap: 10px; padding: 12px 14px; border-bottom: 1px solid #1F2A42">
+<span style="width: 30px; height: 30px; border-radius: 8px; background: #1E9E8A; display: flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#04201B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="9" r="3"></circle><circle cx="16" cy="10" r="2.5"></circle><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M14 15.5c3 0 7 1.5 7 4.5"></path></svg></span>
+<span style="flex: 1; font-size: 13px; font-weight: 600">Flow Together</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 10px; color: #8B95AB">WEEK 6 OF 10</span>
+</div>
+<div style="padding: 14px">
+<p style="margin: 0; font-size: 20px; font-weight: 700">Cabo Spring Break</p>
+<p style="margin: 6px 0 0; font-size: 15px"><b style="font-size: 26px">$1,240</b> <span style="color: #A3ACC0">of $2,000</span></p>
+<div style="margin-top: 10px; height: 10px; border-radius: 5px; background: #1F2A44; overflow: hidden" role="progressbar" aria-label="Pot progress" aria-valuenow="62" aria-valuemin="0" aria-valuemax="100"><div style="width: 62%; height: 100%; background: #1E9E8A; border-radius: 5px"></div></div>
+<div style="display: flex; justify-content: space-between; margin-top: 6px; font-family: 'JetBrains Mono', monospace; font-size: 10px; color: #8B95AB"><span>62% · ON TRACK</span><span>NEXT AUTO-ADD MON</span></div>
+
+<div style="margin-top: 14px; display: flex; flex-direction: column; gap: 2px">
+<div style="display: flex; align-items: center; gap: 10px; padding: 7px 0"><span style="width: 26px; height: 26px; border-radius: 50%; background: #E8B23F; color: #1A1305; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center">S</span><span style="flex: 1; font-size: 14px">You</span><span style="font-size: 14px; font-weight: 600">$340</span><span style="font-family: 'JetBrains Mono', monospace; font-size: 9px; color: #8B95AB; width: 72px; text-align: right">ONLY YOU</span></div>
+<div style="display: flex; align-items: center; gap: 10px; padding: 7px 0; border-top: 1px solid #1F2A42"><span style="width: 26px; height: 26px; border-radius: 50%; background: #C2557A; color: #FFFFFF; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center">S</span><span style="flex: 1; font-size: 14px">Sarah</span><span style="font-size: 14px; font-weight: 600">$400</span><span style="font-family: 'JetBrains Mono', monospace; font-size: 9px; color: #3DD6B5; width: 72px; text-align: right">SHARED</span></div>
+<div style="display: flex; align-items: center; gap: 10px; padding: 7px 0; border-top: 1px solid #1F2A42"><span style="width: 26px; height: 26px; border-radius: 50%; background: #5865D8; color: #FFFFFF; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center">M</span><span style="flex: 1; font-size: 14px">Marcus</span><span style="font-size: 14px; color: #8B95AB">Private</span><span style="width: 72px"></span></div>
+<div style="display: flex; align-items: center; gap: 10px; padding: 7px 0; border-top: 1px solid #1F2A42"><span style="width: 26px; height: 26px; border-radius: 50%; background: #D9822B; color: #1F1004; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center">A</span><span style="flex: 1; font-size: 14px">Alex</span><span style="font-size: 14px; color: #8B95AB">Private</span><span style="width: 72px"></span></div>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 12px">
+<a href="togmilestone.html" style="display: flex; align-items: center; justify-content: center; height: 46px; border-radius: 12px; background: #1E9E8A; color: #04201B; font-size: 15px; font-weight: 700">Add $50</a>
+<a href="togcreate.html" style="display: flex; align-items: center; justify-content: center; height: 46px; border-radius: 12px; background: #18223A; border: 1px solid #2A3550; color: #EEF1F7; font-size: 15px; font-weight: 600">Pot settings</a>
+</div>
+</div>
+</div>
+<div style="display: flex; align-items: flex-end; gap: 8px; margin-top: 4px">
+<span style="width: 26px; height: 26px; border-radius: 50%; background: #5865D8; color: #FFFFFF; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0">M</span>
+<p style="margin: 0; background: #1C2539; padding: 9px 14px; border-radius: 18px; font-size: 15px">62% already?? we're actually doing this</p>
+</div>
+</div>
+
+<div style="padding: 10px 14px 0; border-top: 1px solid #1B2438; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; align-items: center; gap: 8px">
+<span style="width: 32px; height: 32px; border-radius: 50%; background: #1C2539; color: #A3ACC0; display: flex; align-items: center; justify-content: center; font-size: 20px">+</span>
+<span style="flex: 1; display: flex; align-items: center; height: 36px; border: 1px solid #2A3550; border-radius: 18px; padding: 0 14px; font-size: 15px; color: #8B95AB">iMessage</span>
+</div>
+<div style="height: 5px; width: 134px; border-radius: 3px; background: #E6E9F0; align-self: center; margin: 8px 0"></div>
+</div>
+</div>
+</div>
+</body>
+</html>

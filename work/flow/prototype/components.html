@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="dark">
+<title>Flow Split · Components and states | Flow prototype</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+<style>
+.pbar{position:sticky;top:0;z-index:50;display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1rem;padding:.55rem 1rem;background:#050505;color:#b4b4c0;border-bottom:1px solid #24242b;font:500 13px/1.4 system-ui,-apple-system,sans-serif}
+.pbar a{color:#f2f2f2;text-decoration:none;min-height:32px;display:inline-flex;align-items:center}
+.pbar a:hover{color:#cdff50}.pbar a:focus-visible{outline:2px solid #cdff50;outline-offset:2px;border-radius:4px}
+.pbar .sp{margin-left:auto}
+.pframe{margin:24px auto 40px;width:393px;border-radius:44px;overflow:hidden;box-shadow:0 30px 80px -30px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.08)}
+.pwide{min-width:0}
+@media (max-width:420px){.pframe{margin:0 auto;border-radius:0;box-shadow:none;zoom:calc(100vw / 393px)}}
+body{background:#111}</style>
+</head>
+<body>
+<nav class="pbar" aria-label="Prototype"><a href="../">← Flow case study</a><a href="./">All screens</a><span class="sp">Flow concept prototype · synthetic people and amounts</span></nav>
+<div class="pframe">
+<div style="width: 393px; height: 852px; overflow: hidden; background: #0A1122; color: #EEF1F7; font-family: Inter, system-ui, sans-serif; box-sizing: border-box; padding: 26px 22px; display: flex; flex-direction: column; gap: 22px">
+
+<section style="display: flex; flex-direction: column; gap: 9px">
+<h2 style="margin: 0 0 4px; font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 500; color: #8B95AB; letter-spacing: 0.1em">STATUS CHIP · 5 VARIANTS</h2>
+<div style="display: flex; align-items: center; gap: 14px"><span style="width: 104px; font-family: 'JetBrains Mono', monospace; font-size: 10px; font-weight: 600; color: #3DD6B5; background: rgba(43,181,157,0.14); padding: 5px 10px; border-radius: 999px; box-sizing: border-box">✓ PAID</span><span style="font-size: 12px; color: #A3ACC0">Funds received · teal</span></div>
+<div style="display: flex; align-items: center; gap: 14px"><span style="width: 104px; font-family: 'JetBrains Mono', monospace; font-size: 10px; font-weight: 600; color: #F0B84A; background: rgba(232,178,63,0.14); padding: 5px 10px; border-radius: 999px; box-sizing: border-box">◷ PENDING</span><span style="font-size: 12px; color: #A3ACC0">Opened, not yet paid · gold</span></div>
+<div style="display: flex; align-items: center; gap: 14px"><span style="width: 104px; font-family: 'JetBrains Mono', monospace; font-size: 10px; font-weight: 600; color: #B4BCCD; background: rgba(154,163,184,0.12); padding: 5px 10px; border-radius: 999px; box-sizing: border-box">◌ WAITING</span><span style="font-size: 12px; color: #A3ACC0">Request not yet opened · gray</span></div>
+<div style="display: flex; align-items: center; gap: 14px"><span style="width: 104px; font-family: 'JetBrains Mono', monospace; font-size: 10px; font-weight: 600; color: #FF8A8A; background: rgba(229,72,77,0.18); padding: 5px 10px; border-radius: 999px; box-sizing: border-box">✕ DECLINED</span><span style="font-size: 12px; color: #A3ACC0">Recipient refused · red</span></div>
+<div style="display: flex; align-items: center; gap: 14px"><span style="width: 104px; font-family: 'JetBrains Mono', monospace; font-size: 10px; font-weight: 600; color: #FF8A8A; background: rgba(229,72,77,0.18); border: 1px solid rgba(229,72,77,0.5); padding: 4px 9px; border-radius: 999px; box-sizing: border-box">⚠ FAILED</span><span style="font-size: 12px; color: #A3ACC0">Transfer error · red + alert</span></div>
+</section>
+
+<section style="border-top: 1px solid #1B2438; padding-top: 18px">
+<h2 style="margin: 0 0 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 500; color: #8B95AB; letter-spacing: 0.1em">PROGRESS RING</h2>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; text-align: center">
+<div><span style="margin: 0 auto; width: 52px; height: 52px; border-radius: 50%; border: 4px solid #E8B23F; box-sizing: border-box; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700">1/3</span><p style="margin: 6px 0 0; font-family: 'JetBrains Mono', monospace; font-size: 9px; color: #8B95AB">IN PROGRESS</p></div>
+<div><span style="margin: 0 auto; width: 52px; height: 52px; border-radius: 50%; border: 4px solid #1E9E8A; box-sizing: border-box; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700">2/3</span><p style="margin: 6px 0 0; font-family: 'JetBrains Mono', monospace; font-size: 9px; color: #8B95AB">PARTIAL</p></div>
+<div><span style="margin: 0 auto; width: 52px; height: 52px; border-radius: 50%; border: 4px solid #1E9E8A; box-sizing: border-box; display: flex; align-items: center; justify-content: center; color: #3DD6B5; font-size: 18px">✓</span><p style="margin: 6px 0 0; font-family: 'JetBrains Mono', monospace; font-size: 9px; color: #8B95AB">SETTLED</p></div>
+<div><span style="margin: 0 auto; width: 52px; height: 52px; border-radius: 50%; border: 4px solid #1E9E8A; box-sizing: border-box; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700">2/3</span><p style="margin: 6px 0 0; font-family: 'JetBrains Mono', monospace; font-size: 9px; color: #FF8A8A">DECLINED</p></div>
+</div>
+</section>
+
+<section style="border-top: 1px solid #1B2438; padding-top: 18px; display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0 0 2px; font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 500; color: #8B95AB; letter-spacing: 0.1em">PARTICIPANT ROW · AMOUNT CARD</h2>
+<div style="display: flex; align-items: center; gap: 12px; background: #121A2E; border: 1px solid #1F2A44; border-radius: 14px; padding: 12px 14px">
+<span style="width: 36px; height: 36px; border-radius: 50%; background: #1E9E8A; color: #06231E; font-weight: 700; display: flex; align-items: center; justify-content: center">M</span>
+<div style="flex: 1"><p style="margin: 0; font-size: 15px; font-weight: 600">Maya Chen</p><p style="margin: 2px 0 0; font-family: 'JetBrains Mono', monospace; font-size: 10px; color: #8B95AB">+1 ••• 4821</p></div>
+<span style="font-size: 15px; font-weight: 600">$31.50</span>
+</div>
+<div style="background: #121A2E; border: 1px solid #1F2A44; border-radius: 14px; padding: 14px 16px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 10px; color: #8B95AB; letter-spacing: 0.08em">TOTAL · LARDO</p>
+<p style="margin: 4px 0 0; font-size: 28px; font-weight: 700">$94.50</p>
+</div>
+</section>
+
+<section style="border-top: 1px solid #1B2438; padding-top: 18px">
+<h2 style="margin: 0 0 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 500; color: #8B95AB; letter-spacing: 0.1em">COLOR · TYPE</h2>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px">
+<div><span style="display: block; height: 30px; border-radius: 8px; background: #0A1122; border: 1px solid #2A3550"></span><p style="margin: 5px 0 0; font-family: 'JetBrains Mono', monospace; font-size: 9px; color: #8B95AB">NAVY BG</p></div>
+<div><span style="display: block; height: 30px; border-radius: 8px; background: #E8B23F"></span><p style="margin: 5px 0 0; font-family: 'JetBrains Mono', monospace; font-size: 9px; color: #8B95AB">GOLD</p></div>
+<div><span style="display: block; height: 30px; border-radius: 8px; background: #1E9E8A"></span><p style="margin: 5px 0 0; font-family: 'JetBrains Mono', monospace; font-size: 9px; color: #8B95AB">TEAL</p></div>
+<div><span style="display: block; height: 30px; border-radius: 8px; background: #E5484D"></span><p style="margin: 5px 0 0; font-family: 'JetBrains Mono', monospace; font-size: 9px; color: #8B95AB">RED</p></div>
+</div>
+<div style="display: flex; align-items: baseline; gap: 14px; margin-top: 16px">
+<div><p style="margin: 0; font-size: 26px; font-weight: 700">$31.50</p><p style="margin: 2px 0 0; font-family: 'JetBrains Mono', monospace; font-size: 9px; color: #8B95AB">INTER · NUMERALS</p></div>
+<div><p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 15px">RTP·8F2C1A9D</p><p style="margin: 2px 0 0; font-family: 'JetBrains Mono', monospace; font-size: 9px; color: #8B95AB">MONO · METADATA</p></div>
+</div>
+</section>
+</div>
+</div>
+</body>
+</html>
