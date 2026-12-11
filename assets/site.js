@@ -29,7 +29,7 @@
   links.addEventListener('click',function(e){if(e.target.closest('a'))setMenu(false)});
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&links.classList.contains('open')){setMenu(false);tog.focus()}});
 
-  var ids=['work','next','about','contact'].filter(function(id){return document.getElementById(id)}),navA=links.querySelectorAll('a[href^="#"]'),ticking=false;
+  var ids=['work','about','contact'].filter(function(id){return document.getElementById(id)}),navA=links.querySelectorAll('a[href^="#"]'),ticking=false;
   window.addEventListener('scroll',function(){
     if(ticking)return;ticking=true;
     requestAnimationFrame(function(){
@@ -43,23 +43,16 @@
   },{passive:true});
 
 
-  // v2: hover previews play on their own on touch screens, while the card is on screen
-  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if(window.matchMedia('(hover: none)').matches&&!reduce&&'IntersectionObserver' in window){
-    var timers=new Map();
-    var po=new IntersectionObserver(function(es){es.forEach(function(e){
-      var c=e.target;
-      if(e.isIntersecting&&!timers.has(c)){timers.set(c,setInterval(function(){c.classList.toggle('play')},2600))}
-      else if(!e.isIntersecting&&timers.has(c)){clearInterval(timers.get(c));timers.delete(c);c.classList.remove('play')}
-    })},{threshold:0.5});
-    document.querySelectorAll('.pcard').forEach(function(c){po.observe(c)});
-  }
-  // keyboard shortcuts on the homepage: 1-6 open a case study (one per card)
-  var cards=document.querySelectorAll('.grid .pcard');
-  if(cards.length){document.addEventListener('keydown',function(e){
-    if(e.metaKey||e.ctrlKey||e.altKey||/INPUT|TEXTAREA|SELECT/.test((e.target.tagName||'')))return;
-    var n=parseInt(e.key,10);if(n>=1&&n<=cards.length){cards[n-1].click()}
-  })}
+  // Before/After toggle on each lead card: a real button with aria-pressed.
+  // Nothing plays on its own and there are no single-key shortcuts (WCAG 2.2.2, 2.1.4).
+  [].slice.call(document.querySelectorAll('.ba')).forEach(function(b){
+    var card=b.closest('.pcard');
+    b.addEventListener('click',function(){
+      var on=b.getAttribute('aria-pressed')!=='true';
+      b.setAttribute('aria-pressed',on);
+      card.classList.toggle('after',on);
+    });
+  });
 
   var items=document.querySelectorAll('.reveal,.dlist,.principles,.plat-row,.handoffs,.ticks,.next-list');
   if(!('IntersectionObserver' in window)){items.forEach(function(el){el.classList.add('vis')});return}

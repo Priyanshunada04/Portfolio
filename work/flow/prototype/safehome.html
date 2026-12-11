@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="dark">
+<title>Flow Safe · Safe to spend | Flow prototype</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#5B9BFF;text-decoration:none}a:hover{color:#8AB8FF}
+</style>
+<style>
+.pbar{position:sticky;top:0;z-index:50;display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1rem;padding:.55rem 1rem;background:#050505;color:#b4b4c0;border-bottom:1px solid #24242b;font:500 13px/1.4 system-ui,-apple-system,sans-serif}
+.pbar a{color:#f2f2f2;text-decoration:none;min-height:32px;display:inline-flex;align-items:center}
+.pbar a:hover{color:#cdff50}.pbar a:focus-visible{outline:2px solid #cdff50;outline-offset:2px;border-radius:4px}
+.pbar .sp{margin-left:auto}
+.pframe{margin:24px auto 40px;width:393px;border-radius:44px;overflow:hidden;box-shadow:0 30px 80px -30px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.08)}
+.pwide{min-width:0}
+@media (max-width:420px){.pframe{margin:0 auto;border-radius:0;box-shadow:none;zoom:calc(100vw / 393px)}}
+body{background:#111}</style>
+</head>
+<body>
+<nav class="pbar" aria-label="Prototype"><a href="../">← Flow case study</a><a href="./">All screens</a><span class="sp">Flow concept prototype · synthetic people and amounts</span></nav>
+<div class="pframe">
+<div style="width: 393px; height: 852px; position: relative; overflow: hidden; background: #0A1122; color: #EEF1F7; font-family: Inter, system-ui, sans-serif; display: flex; flex-direction: column; box-sizing: border-box; padding: 0 16px">
+
+<div style="height: 54px; flex-shrink: 0"></div>
+<div style="display: flex; align-items: center; justify-content: space-between; padding-bottom: 12px">
+<div style="display: flex; align-items: center; gap: 8px">
+<span style="width: 26px; height: 26px; border-radius: 7px; background: #E8B23F; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1A1305" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.4 3.4 8 8 9 4.6-1 8-4.6 8-9V6z"></path></svg></span>
+<h1 style="margin: 0; font-size: 17px; font-weight: 600">Flow Safe</h1>
+</div>
+<a href="safecontrols.html" aria-label="Nudge controls" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: flex-end">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C3CADB" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"></path><circle cx="16" cy="7" r="2"></circle><circle cx="10" cy="17" r="2"></circle></svg></a>
+</div>
+
+<p style="margin: 8px 0 0; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #8B95AB; letter-spacing: 0.08em">SAFE TO SPEND TODAY</p>
+<p style="margin: 4px 0 0; font-size: 56px; font-weight: 700; letter-spacing: -0.03em; line-height: 1">$27</p>
+<p style="margin: 8px 0 0; font-size: 14px; color: #A3ACC0">$192 left for the next 7 days, after bills and your $50 savings goal.</p>
+<a href="safewhy.html" style="margin-top: 6px; font-size: 14px; font-weight: 500; min-height: 36px; display: inline-flex; align-items: center; align-self: flex-start">Why this number? ›</a>
+
+<div style="margin-top: 14px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; background: #121A2E; border: 1px solid #1F2A44; border-radius: 12px; padding: 4px" role="group" aria-label="Forecast range">
+<button type="button" aria-pressed="true" style="height: 36px; border: 0; border-radius: 9px; background: #E8B23F; color: #1A1305; font: 600 13px Inter, sans-serif">7 days</button>
+<button type="button" aria-pressed="false" style="height: 36px; border: 0; border-radius: 9px; background: transparent; color: #C3CADB; font: 500 13px Inter, sans-serif">14 days</button>
+<button type="button" aria-pressed="false" style="height: 36px; border: 0; border-radius: 9px; background: transparent; color: #C3CADB; font: 500 13px Inter, sans-serif">30 days</button>
+</div>
+
+<figure style="margin: 14px 0 0; background: #121A2E; border: 1px solid #1F2A44; border-radius: 16px; padding: 14px 14px 10px">
+<figcaption style="display: flex; justify-content: space-between; font-family: 'JetBrains Mono', monospace; font-size: 10px; color: #8B95AB; letter-spacing: 0.06em"><span>PROJECTED BALANCE</span><span>LOW POINT $242 · FRI</span></figcaption>
+<svg width="331" height="130" viewBox="0 0 331 130" role="img" aria-label="Projected balance falls from $1,482 today to a low of $242 on Friday after rent, then rises to $2,600 on Monday after payday" style="display: block; margin-top: 8px">
+<line x1="0" y1="104" x2="331" y2="104" stroke="#1F2A44" stroke-dasharray="3 4"></line>
+<text x="331" y="100" text-anchor="end" fill="#8B95AB" font-family="JetBrains Mono" font-size="9">$300 floor</text>
+<polyline points="6,58 54,60 102,63 150,66 198,112 246,114 294,116" fill="none" stroke="#E8B23F" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"></polyline>
+<polyline points="294,116 325,22" fill="none" stroke="#1E9E8A" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="4 4"></polyline>
+<circle cx="198" cy="112" r="4" fill="#E8B23F"></circle>
+<circle cx="325" cy="22" r="4" fill="#1E9E8A"></circle>
+<text x="6" y="126" fill="#8B95AB" font-family="JetBrains Mono" font-size="9">TUE</text>
+<text x="198" y="126" text-anchor="middle" fill="#F0B84A" font-family="JetBrains Mono" font-size="9">FRI · RENT</text>
+<text x="325" y="126" text-anchor="end" fill="#3DD6B5" font-family="JetBrains Mono" font-size="9">MON</text>
+</svg>
+</figure>
+
+<p style="margin: 18px 2px 8px; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #8B95AB; letter-spacing: 0.08em">COMING UP</p>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; align-items: center; gap: 12px; background: #121A2E; border: 1px solid #1F2A44; border-radius: 12px; padding: 10px 14px">
+<span style="width: 8px; height: 8px; border-radius: 50%; background: #E8B23F"></span>
+<div style="flex: 1"><p style="margin: 0; font-size: 14px; font-weight: 600">Rent</p><p style="margin: 1px 0 0; font-family: 'JetBrains Mono', monospace; font-size: 10px; color: #8B95AB">FRI · DETECTED MONTHLY</p></div>
+<span style="font-size: 14px; font-weight: 600">−$1,150</span>
+</div>
+<div style="display: flex; align-items: center; gap: 12px; background: #121A2E; border: 1px solid #1F2A44; border-radius: 12px; padding: 10px 14px">
+<span style="width: 8px; height: 8px; border-radius: 50%; background: #E8B23F"></span>
+<div style="flex: 1"><p style="margin: 0; font-size: 14px; font-weight: 600">Phone + streaming</p><p style="margin: 1px 0 0; font-family: 'JetBrains Mono', monospace; font-size: 10px; color: #8B95AB">SAT · 2 BILLS</p></div>
+<span style="font-size: 14px; font-weight: 600">−$90</span>
+</div>
+<div style="display: flex; align-items: center; gap: 12px; background: #121A2E; border: 1px solid #1F2A44; border-radius: 12px; padding: 10px 14px">
+<span style="width: 8px; height: 8px; border-radius: 50%; background: #1E9E8A"></span>
+<div style="flex: 1"><p style="margin: 0; font-size: 14px; font-weight: 600">Paycheck</p><p style="margin: 1px 0 0; font-family: 'JetBrains Mono', monospace; font-size: 10px; color: #8B95AB">MON · ESTIMATED</p></div>
+<span style="font-size: 14px; font-weight: 600; color: #3DD6B5">+$2,400</span>
+</div>
+</div>
+
+<div style="flex: 1"></div>
+<a href="safechat.html" style="display: flex; align-items: center; justify-content: center; height: 50px; border-radius: 14px; background: #18223A; border: 1px solid #2A3550; color: #EEF1F7; font-size: 15px; font-weight: 600">See a nudge in iMessage</a>
+<div style="height: 5px; width: 134px; border-radius: 3px; background: #E6E9F0; align-self: center; margin: 14px 0 8px"></div>
+</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="dark">
+<title>Flow Safe · Paycheck widget | Flow prototype</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#5B9BFF;text-decoration:none}a:hover{color:#8AB8FF}
+</style>
+<style>
+.pbar{position:sticky;top:0;z-index:50;display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1rem;padding:.55rem 1rem;background:#050505;color:#b4b4c0;border-bottom:1px solid #24242b;font:500 13px/1.4 system-ui,-apple-system,sans-serif}
+.pbar a{color:#f2f2f2;text-decoration:none;min-height:32px;display:inline-flex;align-items:center}
+.pbar a:hover{color:#cdff50}.pbar a:focus-visible{outline:2px solid #cdff50;outline-offset:2px;border-radius:4px}
+.pbar .sp{margin-left:auto}
+.pframe{margin:24px auto 40px;width:393px;border-radius:44px;overflow:hidden;box-shadow:0 30px 80px -30px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.08)}
+.pwide{min-width:0}
+@media (max-width:420px){.pframe{margin:0 auto;border-radius:0;box-shadow:none;zoom:calc(100vw / 393px)}}
+body{background:#111}</style>
+</head>
+<body>
+<nav class="pbar" aria-label="Prototype"><a href="../">← Flow case study</a><a href="./">All screens</a><span class="sp">Flow concept prototype · synthetic people and amounts</span></nav>
+<div class="pframe">
+<div style="width: 393px; height: 852px; position: relative; overflow: hidden; background: #0C1630; color: #EEF1F7; font-family: Inter, system-ui, sans-serif; display: flex; flex-direction: column; box-sizing: border-box; padding: 0 24px">
+<div aria-hidden="true" style="position: absolute; left: -140px; bottom: -120px; width: 520px; height: 520px; border-radius: 50%; background: #15255A"></div>
+
+<div style="height: 70px; flex-shrink: 0"></div>
+
+<div style="position: relative; background: rgba(15,23,41,0.94); border: 1px solid #2A3757; border-radius: 24px; padding: 18px">
+<div style="display: flex; align-items: center; gap: 8px">
+<span style="width: 22px; height: 22px; border-radius: 6px; background: #E8B23F; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#1A1305" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.4 3.4 8 8 9 4.6-1 8-4.6 8-9V6z"></path></svg></span>
+<span style="font-size: 12px; font-weight: 600; color: #C3CADB">Flow Safe</span>
+<span style="margin-left: auto; font-family: 'JetBrains Mono', monospace; font-size: 10px; color: #3DD6B5; letter-spacing: 0.06em">PAYCHECK DEPOSITED</span>
+</div>
+<p style="margin: 14px 0 0; font-size: 34px; font-weight: 700; letter-spacing: -0.02em">+$2,400</p>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 12px">
+<div style="background: #121A2E; border-radius: 14px; padding: 10px 12px"><p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 10px; color: #8B95AB">AUTO-SAVED</p><p style="margin: 3px 0 0; font-size: 17px; font-weight: 700; color: #3DD6B5">$200</p></div>
+<div style="background: #121A2E; border-radius: 14px; padding: 10px 12px"><p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 10px; color: #8B95AB">SAFE TO SPEND</p><p style="margin: 3px 0 0; font-size: 17px; font-weight: 700; color: #F0B84A">$340/wk</p></div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 12px">
+<a href="safecontrols.html" style="display: flex; align-items: center; justify-content: center; height: 44px; border-radius: 12px; background: #E8B23F; color: #1A1305; font-size: 14px; font-weight: 700">Adjust savings</a>
+<a href="safehome.html" style="display: flex; align-items: center; justify-content: center; height: 44px; border-radius: 12px; background: #18223A; border: 1px solid #2A3550; color: #EEF1F7; font-size: 14px; font-weight: 600">Undo $200 save</a>
+</div>
+</div>
+
+<div aria-hidden="true" style="position: relative; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 26px 22px; margin-top: 34px">
+<span style="height: 62px; border-radius: 16px; background: #1A2850"></span><span style="height: 62px; border-radius: 16px; background: #1A2850"></span><span style="height: 62px; border-radius: 16px; background: #1A2850"></span><span style="height: 62px; border-radius: 16px; background: #1A2850"></span>
+<span style="height: 62px; border-radius: 16px; background: #1A2850"></span><span style="height: 62px; border-radius: 16px; background: #1A2850"></span><span style="height: 62px; border-radius: 16px; background: #1A2850"></span><span style="height: 62px; border-radius: 16px; background: #1A2850"></span>
+<span style="height: 62px; border-radius: 16px; background: #1A2850"></span><span style="height: 62px; border-radius: 16px; background: #1A2850"></span><span style="height: 62px; border-radius: 16px; background: #1A2850"></span><span style="height: 62px; border-radius: 16px; background: #1A2850"></span>
+</div>
+
+<div style="flex: 1"></div>
+<div aria-hidden="true" style="position: relative; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px; background: rgba(21,33,66,0.85); border-radius: 30px; padding: 16px 18px; margin: 0 -10px 12px">
+<span style="height: 58px; border-radius: 15px; background: #22346A"></span><span style="height: 58px; border-radius: 15px; background: #22346A"></span><span style="height: 58px; border-radius: 15px; background: #22346A"></span><span style="height: 58px; border-radius: 15px; background: #22346A"></span>
+</div>
+<div style="position: relative; height: 5px; width: 134px; border-radius: 3px; background: #E6E9F0; align-self: center; margin-bottom: 8px"></div>
+</div>
+</div>
+</body>
+</html>
