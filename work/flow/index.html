@@ -14,9 +14,7 @@
 <meta property="og:url" content="https://nadadesign.netlify.app/work/flow/">
 <meta property="og:image" content="https://nadadesign.netlify.app/assets/preview/flow-b.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Outfit:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" href="../../assets/fonts/playfair-var.woff2" as="font" type="font/woff2" crossorigin>
 <script>document.documentElement.classList.add('js')</script>
 <link rel="stylesheet" href="../../assets/site.css">
 <script type="speculationrules">{"prefetch":[{"source":"document","where":{"href_matches":"/work/*"},"eagerness":"moderate"}]}</script>
@@ -46,20 +44,34 @@
 
     <article class="case page" aria-labelledby="flow-title">
       <div class="case-head">
-        <div class="case-kicker"><span class="case-num">06</span><span class="pill">Concept project</span><span class="pill">Fintech</span><span class="pill">Conversational AI</span></div>
+        <div class="case-kicker"><span class="case-num">06</span><span class="pill">Fintech</span><span class="pill">Conversational AI</span></div>
         <h1 class="case-title" id="flow-title" style="view-transition-name:t-flow">Flow: banking that disappears</h1>
         <p class="case-lede">AI money tools for Gen Z that show up inside iMessage, Instagram and Uber at the moment someone is about to spend, instead of asking them to open a separate banking app.</p>
+        <div class="case-status">
+          <span class="status s-concept">Concept</span>
+          <p class="tested"><b>Tested:</b> not yet tested with users · concept, not built for production</p>
+        </div>
         <dl class="case-meta">
-          <div><dt>My role</dt><dd>End to end: research, platform architecture, interaction design</dd></div>
-          <div><dt>Deliverables</dt><dd>21-screen clickable prototype across all three products, architecture docs, React case-study site</dd></div>
-          <div><dt>Surfaces</dt><dd>iMessage, lock screen, widgets</dd></div>
-          <div><dt>Status</dt><dd>Concept, not built for production</dd></div>
+          <div><dt>Role</dt><dd>End to end: research, platform architecture, interaction design for iMessage, the lock screen and widgets</dd></div>
+          <div><dt>Team</dt><dd>Solo</dd></div>
+          <div><dt>Tools</dt><dd>Figma, React</dd></div>
+          <div><dt>Links</dt><dd><a href="prototype/">Clickable prototype</a><br><a href="https://flowbanking.netlify.app/" target="_blank" rel="noopener">Case-study site<span aria-hidden="true"> ↗</span><span class="vh"> (opens in a new tab)</span></a><br><a href="https://github.com/Priyanshunada04/Flow" target="_blank" rel="noopener">GitHub<span aria-hidden="true"> ↗</span><span class="vh"> (opens in a new tab)</span></a></dd></div>
         </dl>
+        <div class="callouts">
+          <div class="callout">
+            <h2 class="h4">Key decision</h2>
+            <p><strong>Build into the chat, not a new app.</strong> The conversation is where the decision happens, so every card had to work in the small space each platform allows.</p>
+          </div>
+          <div class="callout result">
+            <h2 class="h4">Result</h2>
+            <p>A 21-screen clickable prototype across all three products, architecture docs and a React case-study site. Not built for production.</p>
+          </div>
+        </div>
       </div>
 
       <figure class="shot" style="view-transition-name:m-flow">
         <div class="strip" tabindex="0" role="region" aria-label="Flow Split screens, scroll sideways to see all nine">
-          <img src="../../assets/flow-split-flow.jpg" width="3212" height="760" alt="Nine iPhone screens of the Flow Split flow, left to right: an iMessage group chat where Flow detects a $94.50 dinner bill and suggests a split; split details with Equal, Custom and Itemized options; Apple Pay confirming a $31.50 share; processing; split sent with $63.00 outstanding; live status at 2 of 3 paid with a nudge for the friend who hasn't opened it; a decline path with options to cover the share, nudge again or cancel; split settled; and a sheet of status chips and components.">
+          <picture><source type="image/avif" srcset="../../assets/flow-split-flow-1606.avif 1606w, ../../assets/flow-split-flow-3212.avif 3212w" sizes="(max-width: 820px) 1437px, 1860px"><source type="image/webp" srcset="../../assets/flow-split-flow-1606.webp 1606w, ../../assets/flow-split-flow-3212.webp 3212w" sizes="(max-width: 820px) 1437px, 1860px"><img decoding="async" src="../../assets/flow-split-flow.jpg" width="3212" height="760" alt="Nine iPhone screens of the Flow Split flow, left to right: an iMessage group chat where Flow detects a $94.50 dinner bill and suggests a split; split details with Equal, Custom and Itemized options; Apple Pay confirming a $31.50 share; processing; split sent with $63.00 outstanding; live status at 2 of 3 paid with a nudge for the friend who hasn't opened it; a decline path with options to cover the share, nudge again or cancel; split settled; and a sheet of status chips and components."></picture>
         </div>
         <figcaption>Flow Split, end to end: from "total was $94.50, splitting 3 ways" in a group chat to a settled split. Scroll sideways to see every screen.</figcaption>
       </figure>
@@ -123,7 +135,7 @@
 
           <div class="panel" role="tabpanel" id="panel-split" aria-labelledby="tab-split">
             <figure class="feature-img">
-              <img src="../../assets/flow-split-decline.jpg" width="925" height="967" loading="lazy" alt="Two Split Status screens side by side. Left: 2 of 3 paid, Devon's request not yet opened, with a prompt to send a gentle nudge. Right: Devon declined; a red banner says $31.50 is unsettled and no funds moved, with options to cover Devon's share, nudge again or cancel the split.">
+              <picture><source type="image/avif" srcset="../../assets/flow-split-decline-462.avif 462w, ../../assets/flow-split-decline-925.avif 925w" sizes="(max-width: 820px) 100vw, 640px"><source type="image/webp" srcset="../../assets/flow-split-decline-462.webp 462w, ../../assets/flow-split-decline-925.webp 925w" sizes="(max-width: 820px) 100vw, 640px"><img decoding="async" src="../../assets/flow-split-decline.jpg" width="925" height="967" loading="lazy" alt="Two Split Status screens side by side. Left: 2 of 3 paid, Devon's request not yet opened, with a prompt to send a gentle nudge. Right: Devon declined; a red banner says $31.50 is unsettled and no funds moved, with options to cover Devon's share, nudge again or cancel the split."></picture>
             </figure>
             <div class="prose">
               <p class="panel-title">Designing for "no"</p>
@@ -135,7 +147,7 @@
 
           <div class="panel wide" role="tabpanel" id="panel-safe" aria-labelledby="tab-safe">
             <figure class="feature-img">
-              <img src="../../assets/flow-safe-screens.jpg" width="1600" height="1130" loading="lazy" alt="Three Flow Safe screens. A lock-screen notification: Coffee puts you $12 over today's safe spend, with Skip it, I'm aware and Why am I seeing this. The Safe to spend screen: $27 today, a 7-day balance forecast that dips on rent day, and upcoming rent, bills and paycheck. The Why $27 today sheet: balance $1,482 minus rent, bills and a savings goal leaves $192 for 7 days, with confidence levels and buttons to correct a bill, paycheck date or account.">
+              <picture><source type="image/avif" srcset="../../assets/flow-safe-screens-800.avif 800w, ../../assets/flow-safe-screens-1600.avif 1600w" sizes="(max-width: 820px) 100vw, 640px"><source type="image/webp" srcset="../../assets/flow-safe-screens-800.webp 800w, ../../assets/flow-safe-screens-1600.webp 1600w" sizes="(max-width: 820px) 100vw, 640px"><img decoding="async" src="../../assets/flow-safe-screens.jpg" width="1600" height="1130" loading="lazy" alt="Three Flow Safe screens. A lock-screen notification: Coffee puts you $12 over today's safe spend, with Skip it, I'm aware and Why am I seeing this. The Safe to spend screen: $27 today, a 7-day balance forecast that dips on rent day, and upcoming rent, bills and paycheck. The Why $27 today sheet: balance $1,482 minus rent, bills and a savings goal leaves $192 for 7 days, with confidence levels and buttons to correct a bill, paycheck date or account."></picture>
             </figure>
             <div class="prose">
               <p class="panel-title">A heads-up that shows its math</p>
@@ -147,7 +159,7 @@
 
           <div class="panel wide" role="tabpanel" id="panel-together" aria-labelledby="tab-together">
             <figure class="feature-img">
-              <img src="../../assets/flow-together-screens.jpg" width="1600" height="1130" loading="lazy" alt="Three Flow Together screens. Creating a pot: Cabo Spring Break, $2,000 by March 14, four members from the chat, $50 auto-added each Monday, and a switch to show what I've paid that is off by default. The group chat at 90 percent with a celebration for everyone and a private card only you see saying you're $40 behind, with ways to catch up. Releasing the pot: $2,000 to Sarah for the house, with Sarah and Marcus approved, your turn, and Alex not yet, since 3 of 4 must approve.">
+              <picture><source type="image/avif" srcset="../../assets/flow-together-screens-800.avif 800w, ../../assets/flow-together-screens-1600.avif 1600w" sizes="(max-width: 820px) 100vw, 640px"><source type="image/webp" srcset="../../assets/flow-together-screens-800.webp 800w, ../../assets/flow-together-screens-1600.webp 1600w" sizes="(max-width: 820px) 100vw, 640px"><img decoding="async" src="../../assets/flow-together-screens.jpg" width="1600" height="1130" loading="lazy" alt="Three Flow Together screens. Creating a pot: Cabo Spring Break, $2,000 by March 14, four members from the chat, $50 auto-added each Monday, and a switch to show what I've paid that is off by default. The group chat at 90 percent with a celebration for everyone and a private card only you see saying you're $40 behind, with ways to catch up. Releasing the pot: $2,000 to Sarah for the house, with Sarah and Marcus approved, your turn, and Alex not yet, since 3 of 4 must approve."></picture>
             </figure>
             <div class="prose">
               <p class="panel-title">Saving as a group, without calling anyone out</p>
@@ -171,6 +183,17 @@
         <div class="limits">
           <p><strong>What exists and what doesn't.</strong> A 21-screen clickable prototype covering Split, Safe and Together, three earlier Figma prototypes, architecture docs and a case-study site. The message parsing and spending forecast are designed, not built, and I haven't tested the concept with users yet. If I took it further, I'd start by watching five friend groups settle a real shared bill.</p>
         </div>
+        <!-- DRAFT: "What I learned" bullets are placeholders to be rewritten by Priyanshu before this page goes to production. -->
+        <div class="decisions">
+          <h2 class="h4">What I learned</h2>
+          <p class="draft-note">Draft copy · to be rewritten in my own words</p>
+          <ol class="dlist">
+            <li><b>Design for the moment, not the app.</b><span>DRAFT: Meeting people inside the chat where they already decide meant giving up space and control, and designing every card for a small window.</span></li>
+            <li><b>Explain the number before asking for trust.</b><span>DRAFT: A forecast people can question, and correct, is one they keep using.</span></li>
+            <li><b>Words, not just colour.</b><span>DRAFT: Labels and icons for every money status made the design work for colourblind users and screen readers.</span></li>
+          </ol>
+        </div>
+
         <div class="links">
           <a class="btn btn-a" href="prototype/main.html">Prototype: Split <span class="arr" aria-hidden="true">→</span></a>
           <a class="btn btn-a" href="prototype/safelock.html">Prototype: Safe <span class="arr" aria-hidden="true">→</span></a>
@@ -184,7 +207,7 @@
     <p class="label" style="margin-top:3.5rem">Next project</p>
     <a class="nextp" href="../../work/closet/">
         <div class="pmedia" style="view-transition-name:m-closet">
-          <picture><img src="../../assets/preview/closet-a.jpg" width="1200" height="750" loading="lazy" decoding="async" alt=""></picture>
+          <picture><source type="image/avif" srcset="../../assets/preview/closet-a-600.avif 600w, ../../assets/preview/closet-a-1200.avif 1200w" sizes="(max-width: 820px) 100vw, 520px"><source type="image/webp" srcset="../../assets/preview/closet-a-600.webp 600w, ../../assets/preview/closet-a-1200.webp 1200w" sizes="(max-width: 820px) 100vw, 520px"><img src="../../assets/preview/closet-a.jpg" width="1200" height="750" loading="lazy" decoding="async" alt=""></picture>
         </div>
         <div>
           <div class="pkick"><span class="case-num">07</span><span class="status s-concept">Concept</span></div>

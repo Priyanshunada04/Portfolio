@@ -18,9 +18,7 @@
 <meta property="og:image:alt" content="INARA case study by Priyanshu Nada, beside the owner app showing INARA's draft reply waiting for the owner's approval.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://nadadesign.netlify.app/assets/og/inara.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Outfit:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" href="../../assets/fonts/playfair-var.woff2" as="font" type="font/woff2" crossorigin>
 <script>document.documentElement.classList.add('js')</script>
 <link rel="stylesheet" href="../../assets/site.css">
 <script type="speculationrules">{"prefetch":[{"source":"document","where":{"href_matches":"/work/*"},"eagerness":"moderate"}]}</script>
@@ -78,7 +76,8 @@
 
       <figure class="shot phone" style="view-transition-name:m-inara">
         <picture>
-          <source type="image/webp" srcset="../../assets/inara-conversation-500.webp 500w, ../../assets/inara-conversation-1000.webp 1000w" sizes="(max-width: 560px) 100vw, 500px">
+          <source type="image/avif" srcset="../../assets/inara-conversation-500.avif 500w, ../../assets/inara-conversation-1000.avif 1000w" sizes="(max-width: 560px) 100vw, 500px">
+                  <source type="image/webp" srcset="../../assets/inara-conversation-500.webp 500w, ../../assets/inara-conversation-1000.webp 1000w" sizes="(max-width: 560px) 100vw, 500px">
           <img src="../../assets/inara-draft.jpg" width="1000" height="1040" fetchpriority="high" decoding="async" alt="The owner app on a phone, in a guest conversation. The guest's 11:42 PM text asks: Could I check out at 1 tomorrow instead of 11? Below it, INARA's draft, marked Waiting for you, reads: We've noted your request for a 1 PM checkout. The front desk will confirm in the morning. Under the draft: Why this reply: Guest asked to check out late. This says you'll confirm, it promises nothing. The send button has turned into Tap again to send, with Edit draft, Write my own and Don't send below it.">
         </picture>
         <figcaption>A guest conversation: INARA's draft shows why it was written and waits for the owner. Demo data for a fictional motel.</figcaption>
@@ -184,6 +183,7 @@
             <figure>
               <div class="feature-img phone">
                 <picture>
+                  <source type="image/avif" srcset="../../assets/inara-today-500.avif 500w, ../../assets/inara-today-1000.avif 1000w" sizes="(max-width: 820px) 100vw, 520px">
                   <source type="image/webp" srcset="../../assets/inara-today-500.webp 500w, ../../assets/inara-today-1000.webp 1000w" sizes="(max-width: 820px) 100vw, 520px">
                   <img src="../../assets/inara-today.jpg" width="1000" height="1040" loading="lazy" decoding="async" alt="The Today screen on a phone for Palm Court Inn, a fictional motel. A Morning Brief card reads: Overnight, INARA answered 6 texts automatically; 2 replies are waiting for you. There was 1 urgent alert, and 1 of the 4 open jobs is running late. Today has 3 arrivals and 2 departures, and 19 rooms are ready for the 3 still to arrive. Below it, a Needs you list with 5 items starts with Room 207, a guest complaint: The bathroom ceiling is leaking, 2 hours ago.">
                 </picture>
@@ -240,7 +240,7 @@
     <p class="label" style="margin-top:3.5rem">Next project</p>
     <a class="nextp" href="../../work/gonna/">
         <div class="pmedia" style="view-transition-name:m-gonna">
-          <picture><source type="image/webp" srcset="../../assets/preview/gonna-a.webp"><img src="../../assets/preview/gonna-a.jpg" width="1200" height="750" loading="lazy" decoding="async" alt=""></picture>
+          <picture><source type="image/avif" srcset="../../assets/preview/gonna-a-600.avif 600w, ../../assets/preview/gonna-a-1200.avif 1200w" sizes="(max-width: 820px) 100vw, 520px"><source type="image/webp" srcset="../../assets/preview/gonna-a-600.webp 600w, ../../assets/preview/gonna-a-1200.webp 1200w" sizes="(max-width: 820px) 100vw, 520px"><img src="../../assets/preview/gonna-a.jpg" width="1200" height="750" loading="lazy" decoding="async" alt=""></picture>
         </div>
         <div>
           <div class="pkick"><span class="case-num">02</span><span class="status s-app">Working app</span></div>

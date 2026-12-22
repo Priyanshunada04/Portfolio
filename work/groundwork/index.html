@@ -14,9 +14,7 @@
 <meta property="og:url" content="https://nadadesign.netlify.app/work/groundwork/">
 <meta property="og:image" content="https://nadadesign.netlify.app/assets/preview/groundwork-b.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Outfit:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" href="../../assets/fonts/playfair-var.woff2" as="font" type="font/woff2" crossorigin>
 <script>document.documentElement.classList.add('js')</script>
 <link rel="stylesheet" href="../../assets/site.css">
 <script type="speculationrules">{"prefetch":[{"source":"document","where":{"href_matches":"/work/*"},"eagerness":"moderate"}]}</script>
@@ -46,20 +44,34 @@
 
     <article class="case page" aria-labelledby="groundwork-title">
       <div class="case-head">
-        <div class="case-kicker"><span class="case-num">05</span><span class="pill">Concept project</span><span class="pill">Healthcare AI</span><span class="pill">Grounded summaries</span></div>
+        <div class="case-kicker"><span class="case-num">05</span><span class="pill">Healthcare AI</span><span class="pill">Grounded summaries</span></div>
         <h1 class="case-title" id="groundwork-title" style="view-transition-name:t-groundwork">Groundwork: the patient's story before the scan</h1>
         <p class="case-lede">A context assistant for radiologists. It pulls a patient's history, labs and prior reports into one view before the scan is read, links every line to the record it came from, and flags what's missing or contradictory. It never suggests a diagnosis.</p>
+        <div class="case-status">
+          <span class="status s-concept">Concept</span>
+          <p class="tested"><b>Tested:</b> not yet tested with radiologists · built from one in-depth interview with a radiology resident (48 questions) · synthetic records</p>
+        </div>
         <dl class="case-meta">
-          <div><dt>My role</dt><dd>Research synthesis, interaction and visual design, prototype</dd></div>
-          <div><dt>Research</dt><dd>One in-depth interview with a radiology resident, 48 questions</dd></div>
-          <div><dt>Deliverables</dt><dd>Research board, 13 desktop screens and states, Figma file with a linked prototype</dd></div>
-          <div><dt>Status</dt><dd>Concept · synthetic records · not yet tested with radiologists</dd></div>
+          <div><dt>Role</dt><dd>Research synthesis, interaction and visual design, prototype</dd></div>
+          <div><dt>Team</dt><dd>Solo</dd></div>
+          <div><dt>Tools</dt><dd>Figma</dd></div>
+          <div><dt>Links</dt><dd><a href="https://www.figma.com/proto/5BJNI7uSVZWLaChcW7K2OE/Groundwork?node-id=3-2&amp;starting-point-node-id=3%3A2&amp;scaling=scale-down&amp;content-scaling=fixed" target="_blank" rel="noopener">Figma prototype<span aria-hidden="true"> ↗</span><span class="vh"> (opens in a new tab)</span></a><br><a href="https://www.figma.com/design/5BJNI7uSVZWLaChcW7K2OE/Groundwork" target="_blank" rel="noopener">Figma file<span aria-hidden="true"> ↗</span><span class="vh"> (opens in a new tab)</span></a></dd></div>
         </dl>
+        <div class="callouts">
+          <div class="callout">
+            <h2 class="h4">Key decision</h2>
+            <p><strong>Records, not diagnosis.</strong> Staying on the "assist" side is a design choice, not a setting, and it is why Groundwork is easier to trust and to check.</p>
+          </div>
+          <div class="callout result">
+            <h2 class="h4">Result</h2>
+            <p>A research board, 13 desktop screens and states, and a Figma file with a linked prototype. A concept on synthetic records.</p>
+          </div>
+        </div>
       </div>
 
       <figure class="shot" style="view-transition-name:m-groundwork">
         <div class="strip" tabindex="0" role="region" aria-label="Groundwork screens, scroll sideways to see all six">
-          <img src="../../assets/groundwork-flow.jpg" width="6020" height="720" loading="lazy" alt="Six dark desktop screens of Groundwork, left to right: a worklist of seven CT and MRI studies with context tags such as 1 conflict, 2 missing and Side mismatch; the case context for a CECT abdomen with every line tagged by a blue source chip and a lab report open on the right with the cited line highlighted; two records side by side that disagree about prior surgery; an overdue chest CT follow-up from a 2025 report; the provisional report with the clinical history filled in from records and empty findings and impression fields for the radiologist; and a full-width warning that the request says right knee while the notes say left.">
+          <picture><source type="image/avif" srcset="../../assets/groundwork-flow-3010.avif 3010w, ../../assets/groundwork-flow-6020.avif 6020w" sizes="(max-width: 820px) 2843px, 3679px"><source type="image/webp" srcset="../../assets/groundwork-flow-3010.webp 3010w, ../../assets/groundwork-flow-6020.webp 6020w" sizes="(max-width: 820px) 2843px, 3679px"><img decoding="async" src="../../assets/groundwork-flow.jpg" width="6020" height="720" loading="lazy" alt="Six dark desktop screens of Groundwork, left to right: a worklist of seven CT and MRI studies with context tags such as 1 conflict, 2 missing and Side mismatch; the case context for a CECT abdomen with every line tagged by a blue source chip and a lab report open on the right with the cited line highlighted; two records side by side that disagree about prior surgery; an overdue chest CT follow-up from a 2025 report; the provisional report with the clinical history filled in from records and empty findings and impression fields for the radiologist; and a full-width warning that the request says right knee while the notes say left."></picture>
         </div>
         <figcaption>From worklist to report: context arrives before the scan opens, every line can be checked against its record, and the radiologist writes the findings. Scroll sideways to see every screen.</figcaption>
       </figure>
@@ -103,7 +115,7 @@
           </div>
 
           <div class="panel wide" role="tabpanel" id="panel-gw-src" aria-labelledby="tab-gw-src">
-            <figure class="feature-img"><img src="../../assets/groundwork-source.jpg" width="1600" height="1130" loading="lazy" alt="The case context for Ramesh Kulkarni, CECT abdomen. Left: four items that need attention, a prior-surgery conflict, a missing clinical question, missing ultrasound images and an overdue follow-up, plus creatinine and metformin facts before contrast. Middle: history, lab trend and prior imaging, each line with blue source chips; the bilirubin line is selected. Right: the lab report from 24 October with Total bilirubin 3.8 highlighted, and a list of all seven records."></figure>
+            <figure class="feature-img"><picture><source type="image/avif" srcset="../../assets/groundwork-source-800.avif 800w, ../../assets/groundwork-source-1600.avif 1600w" sizes="(max-width: 820px) 100vw, 640px"><source type="image/webp" srcset="../../assets/groundwork-source-800.webp 800w, ../../assets/groundwork-source-1600.webp 1600w" sizes="(max-width: 820px) 100vw, 640px"><img decoding="async" src="../../assets/groundwork-source.jpg" width="1600" height="1130" loading="lazy" alt="The case context for Ramesh Kulkarni, CECT abdomen. Left: four items that need attention, a prior-surgery conflict, a missing clinical question, missing ultrasound images and an overdue follow-up, plus creatinine and metformin facts before contrast. Middle: history, lab trend and prior imaging, each line with blue source chips; the bilirubin line is selected. Right: the lab report from 24 October with Total bilirubin 3.8 highlighted, and a list of all seven records."></picture></figure>
             <div class="prose">
               <p class="panel-title">One click from a line to the record</p>
               <p>Every line carries a source chip. Clicking it opens the record on the right with the exact words highlighted, so checking takes a second, not a search.</p>
@@ -113,7 +125,7 @@
           </div>
 
           <div class="panel wide" role="tabpanel" id="panel-gw-conf" aria-labelledby="tab-gw-conf">
-            <figure class="feature-img"><img src="../../assets/groundwork-conflict.jpg" width="1600" height="1130" loading="lazy" alt="A screen titled Two records disagree about prior surgery. Left: the scan request with Prior surgery: None highlighted, filled in at booking. Right: a 2019 discharge summary signed by the operating surgeon with Laparoscopic cholecystectomy highlighted. Below, three choices for what the case context should say, with Keep both and mention it in my report selected and a saved confirmation with Undo."></figure>
+            <figure class="feature-img"><picture><source type="image/avif" srcset="../../assets/groundwork-conflict-800.avif 800w, ../../assets/groundwork-conflict-1600.avif 1600w" sizes="(max-width: 820px) 100vw, 640px"><source type="image/webp" srcset="../../assets/groundwork-conflict-800.webp 800w, ../../assets/groundwork-conflict-1600.webp 1600w" sizes="(max-width: 820px) 100vw, 640px"><img decoding="async" src="../../assets/groundwork-conflict.jpg" width="1600" height="1130" loading="lazy" alt="A screen titled Two records disagree about prior surgery. Left: the scan request with Prior surgery: None highlighted, filled in at booking. Right: a 2019 discharge summary signed by the operating surgeon with Laparoscopic cholecystectomy highlighted. Below, three choices for what the case context should say, with Keep both and mention it in my report selected and a saved confirmation with Undo."></picture></figure>
             <div class="prose">
               <p class="panel-title">Show both, let the radiologist decide</p>
               <p>When records disagree, Groundwork doesn't pick a winner. It puts both side by side with who wrote each one and when.</p>
@@ -123,7 +135,7 @@
           </div>
 
           <div class="panel wide" role="tabpanel" id="panel-gw-dx" aria-labelledby="tab-gw-dx">
-            <figure class="feature-img"><img src="../../assets/groundwork-refuse.jpg" width="1600" height="1130" loading="lazy" alt="The Ask the records panel with the question What is the diagnosis? selected. The answer, in an amber card, reads: I don't suggest diagnoses. That's for you and your consultant to decide from the images. I can show what the records say, like the June ultrasound, where the pancreatic head couldn't be seen. A source chip links to the ultrasound report."></figure>
+            <figure class="feature-img"><picture><source type="image/avif" srcset="../../assets/groundwork-refuse-800.avif 800w, ../../assets/groundwork-refuse-1600.avif 1600w" sizes="(max-width: 820px) 100vw, 640px"><source type="image/webp" srcset="../../assets/groundwork-refuse-800.webp 800w, ../../assets/groundwork-refuse-1600.webp 1600w" sizes="(max-width: 820px) 100vw, 640px"><img decoding="async" src="../../assets/groundwork-refuse.jpg" width="1600" height="1130" loading="lazy" alt="The Ask the records panel with the question What is the diagnosis? selected. The answer, in an amber card, reads: I don't suggest diagnoses. That's for you and your consultant to decide from the images. I can show what the records say, like the June ultrasound, where the pancreatic head couldn't be seen. A source chip links to the ultrasound report."></picture></figure>
             <div class="prose">
               <p class="panel-title">It answers about records, never about disease</p>
               <p>The interview drew the line clearly: AI can assist, but it should never decide alone in complex diagnoses or oncology.</p>
@@ -133,7 +145,7 @@
           </div>
 
           <div class="panel wide" role="tabpanel" id="panel-gw-rep" aria-labelledby="tab-gw-rep">
-            <figure class="feature-img"><img src="../../assets/groundwork-handoff.jpg" width="1600" height="1130" loading="lazy" alt="The provisional report screen. Clinical history is drafted from records with small source numbers after each sentence and a tag reading Drafted from records, check it. Findings and Impression are empty fields tagged You write this. A follow-up note about the overdue chest CT sits below. On the right, a Before you send list shows the open conflict, a question waiting on Surgery Unit 2 and the follow-up, above a Send for consultant review button."></figure>
+            <figure class="feature-img"><picture><source type="image/avif" srcset="../../assets/groundwork-handoff-800.avif 800w, ../../assets/groundwork-handoff-1600.avif 1600w" sizes="(max-width: 820px) 100vw, 640px"><source type="image/webp" srcset="../../assets/groundwork-handoff-800.webp 800w, ../../assets/groundwork-handoff-1600.webp 1600w" sizes="(max-width: 820px) 100vw, 640px"><img decoding="async" src="../../assets/groundwork-handoff.jpg" width="1600" height="1130" loading="lazy" alt="The provisional report screen. Clinical history is drafted from records with small source numbers after each sentence and a tag reading Drafted from records, check it. Findings and Impression are empty fields tagged You write this. A follow-up note about the overdue chest CT sits below. On the right, a Before you send list shows the open conflict, a question waiting on Surgery Unit 2 and the follow-up, above a Send for consultant review button."></picture></figure>
             <div class="prose">
               <p class="panel-title">Context goes in; findings stay human</p>
               <p>The clinical history arrives drafted from the records, with source numbers the radiologist can keep or drop.</p>
@@ -143,7 +155,7 @@
           </div>
 
           <div class="panel wide" role="tabpanel" id="panel-gw-edge" aria-labelledby="tab-gw-edge">
-            <figure class="feature-img"><img src="../../assets/groundwork-edges.jpg" width="1600" height="1130" loading="lazy" alt="Two edge cases. Top: an MRI knee case with a full-width amber warning, Which knee? The records don't agree; the request says RIGHT and the orthopaedics note and X-ray say LEFT, with buttons to confirm either side or ask Ortho. Bottom: an emergency head CT for an unknown male where only the request was found, quoted word for word, with a list of what wasn't found and a panel to link records by hospital ID."></figure>
+            <figure class="feature-img"><picture><source type="image/avif" srcset="../../assets/groundwork-edges-800.avif 800w, ../../assets/groundwork-edges-1600.avif 1600w" sizes="(max-width: 820px) 100vw, 640px"><source type="image/webp" srcset="../../assets/groundwork-edges-800.webp 800w, ../../assets/groundwork-edges-1600.webp 1600w" sizes="(max-width: 820px) 100vw, 640px"><img decoding="async" src="../../assets/groundwork-edges.jpg" width="1600" height="1130" loading="lazy" alt="Two edge cases. Top: an MRI knee case with a full-width amber warning, Which knee? The records don't agree; the request says RIGHT and the orthopaedics note and X-ray say LEFT, with buttons to confirm either side or ask Ortho. Bottom: an emergency head CT for an unknown male where only the request was found, quoted word for word, with a list of what wasn't found and a panel to link records by hospital ID."></picture></figure>
             <div class="prose">
               <p class="panel-title">Loud only for safety, honest when thin</p>
               <p>Most of Groundwork is quiet, because reading a scan takes full attention. Side, level and site mismatches are the exception: they take over the screen until someone confirms.</p>
@@ -166,6 +178,17 @@
         <div class="limits">
           <p><strong>What exists and what doesn't.</strong> The research is one interview with one resident at one teaching hospital in India, so the six insights are leads to test, not proven needs. All patients and records are synthetic. Record retrieval, source linking and the word filter are designed, not built. Next: walk the same resident through the prototype (they offered to review it), add a consultant and a referring clinician, and measure time to find prior history and how often people open the source links.</p>
         </div>
+        <!-- DRAFT: "What I learned" bullets are placeholders to be rewritten by Priyanshu before this page goes to production. -->
+        <div class="decisions">
+          <h2 class="h4">What I learned</h2>
+          <p class="draft-note">Draft copy · to be rewritten in my own words</p>
+          <ol class="dlist">
+            <li><b>A narrow scope is a trust feature.</b><span>DRAFT: Leaving diagnosis out made every line something a radiologist can check against its source.</span></li>
+            <li><b>Show the conflict; don't settle it.</b><span>DRAFT: Two records that disagree are more work to resolve, but a silent pick could end up in a signed report.</span></li>
+            <li><b>One interview gives leads, not answers.</b><span>DRAFT: The insights came from one resident, so they are hypotheses to test with more radiologists.</span></li>
+          </ol>
+        </div>
+
         <div class="links">
           <a class="btn btn-a" href="https://www.figma.com/proto/5BJNI7uSVZWLaChcW7K2OE/Groundwork?node-id=3-2&amp;starting-point-node-id=3%3A2&amp;scaling=scale-down&amp;content-scaling=fixed" target="_blank" rel="noopener">Click through the prototype <span class="arr" aria-hidden="true">→</span></a>
           <a class="btn btn-o" href="https://www.figma.com/proto/5BJNI7uSVZWLaChcW7K2OE/Groundwork-%E2%80%94-Radiology-Context-Assistant?node-id=2-2&t=4HUsMPPS23OESzUX-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3%3A2" target="_blank" rel="noopener">Research synthesis</a>
@@ -177,7 +200,7 @@
     <p class="label" style="margin-top:3.5rem">Next project</p>
     <a class="nextp" href="../../work/flow/">
         <div class="pmedia" style="view-transition-name:m-flow">
-          <picture><img src="../../assets/preview/flow-a.jpg" width="1200" height="750" loading="lazy" decoding="async" alt=""></picture>
+          <picture><source type="image/avif" srcset="../../assets/preview/flow-a-600.avif 600w, ../../assets/preview/flow-a-1200.avif 1200w" sizes="(max-width: 820px) 100vw, 520px"><source type="image/webp" srcset="../../assets/preview/flow-a-600.webp 600w, ../../assets/preview/flow-a-1200.webp 1200w" sizes="(max-width: 820px) 100vw, 520px"><img src="../../assets/preview/flow-a.jpg" width="1200" height="750" loading="lazy" decoding="async" alt=""></picture>
         </div>
         <div>
           <div class="pkick"><span class="case-num">06</span><span class="status s-concept">Concept</span></div>

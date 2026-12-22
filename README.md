@@ -21,38 +21,24 @@ More concepts (unnumbered): **Capstack**, funding data founders can trust, with 
 ## Files
 
 ```
-├── index.html                                ← the whole site, no build step
-├── assets/                                   ← case-study screenshots
-│   ├── inara-*.webp / .jpg       ← INARA (WebP + JPEG fallback; demo data, fictional motel)
-│   ├── gonna-flow.jpg            ← 7-screen Gonna strip (demo data)
-│   ├── gonna-when.jpg            ← one question at save time
-│   ├── gonna-read.jpg            ← what the AI read, with sources and Not found
-│   ├── gonna-moment.jpg          ← lock-screen check-in and moment card
-│   ├── gonna-outcome.jpg         ← did you make it, still want this
-│   ├── gonna-week.jpg            ← my week, a change, and a clash
-│   ├── flow-split-flow.jpg       ← 9-screen Flow Split flow (from Figma)
-│   ├── flow-split-decline.jpg    ← status + decline path screens
-│   ├── flow-safe-screens.jpg     ← Safe screens (Claude Design prototype)
-│   ├── flow-together-screens.jpg ← Together screens (Claude Design prototype)
-│   ├── capstack-listing.jpg      ← Capstack screens (Claude Design prototype)
-│   ├── capstack-digest.jpg
-│   ├── capstack-review.jpg
-│   ├── capstack-rules.jpg
-│   ├── closet-flow.jpg           ← 8-screen Closet strip (Claude Design prototype)
-│   ├── closet-explain.jpg        ← reasons, sources, confidence
-│   ├── closet-correct.jpg        ← dress-code fix, Not this, adjusted pick
-│   ├── closet-edges.jpg          ← no events, laundry day, offline
-│   ├── closet-setup.jpg          ← capture, tag review, privacy
-│   ├── groundwork-flow.jpg       ← 6-screen Groundwork strip
-│   ├── groundwork-source.jpg     ← case context with a source open
-│   ├── groundwork-conflict.jpg   ← two records disagree
-│   ├── groundwork-refuse.jpg     ← declines to diagnose
-│   ├── groundwork-handoff.jpg    ← provisional report
-│   └── groundwork-edges.jpg      ← side mismatch, only the request
+├── index.html                    ← homepage, no build step
+├── 404.html                      ← custom not-found page
+├── work/<project>/index.html     ← one case study per project
+├── work/stern/app/               ← static build of stern-app
+├── work/flow/prototype/          ← Flow prototype screens (hosted here)
+├── work/capstack/prototype/      ← Capstack prototype screens (hosted here)
+├── assets/
+│   ├── site.css, site.js         ← shared by every page
+│   ├── fonts/*.woff2             ← self-hosted Playfair Display, Outfit, IBM Plex Mono, subset to the site's characters
+│   ├── preview/<project>-a       ← card images (and -b for INARA and Gonna's Before/After)
+│   ├── og/<project>.jpg          ← 1200×630 share images
+│   └── <project>-<name>          ← case-study images
 ├── Priyanshu_Nada_Product_Design_Resume.pdf
 ├── sitemap.xml, robots.txt
 └── README.md
 ```
+
+Images: every card and case-study image is served as AVIF and WebP at 1x/2x (`<name>-<width>.avif|webp`, used through `srcset`), with a JPEG fallback (`<name>.jpg`). No image carries EXIF, XMP or IPTC metadata. All app screens use demo data with fictional people.
 
 ## Accessibility
 

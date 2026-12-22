@@ -14,9 +14,7 @@
 <meta property="og:url" content="https://nadadesign.netlify.app/work/gonna/">
 <meta property="og:image" content="https://nadadesign.netlify.app/assets/preview/gonna-b.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Outfit:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" href="../../assets/fonts/playfair-var.woff2" as="font" type="font/woff2" crossorigin>
 <script>document.documentElement.classList.add('js')</script>
 <link rel="stylesheet" href="../../assets/site.css">
 <script type="speculationrules">{"prefetch":[{"source":"document","where":{"href_matches":"/work/*"},"eagerness":"moderate"}]}</script>
@@ -46,20 +44,35 @@
 
     <article class="case page" aria-labelledby="gonna-title">
       <div class="case-head">
-        <div class="case-kicker"><span class="case-num">02</span><span class="pill">Working app</span><span class="pill">Consumer AI</span><span class="pill">Human in the loop</span></div>
+        <div class="case-kicker"><span class="case-num">02</span><span class="pill">Consumer AI</span><span class="pill">Human in the loop</span></div>
         <h1 class="case-title" id="gonna-title" style="view-transition-name:t-gonna">Gonna: save the plan, not just the reel</h1>
         <p class="case-lede">When you save a reel, you often decide something too: "I'll go to this bakery on Sunday." Instagram keeps the reel and throws the decision away. Gonna asks one question when you save, "When?", suggests times from your real week, and brings the plan back at the moment you're choosing what to do. The AI reads and remembers; you decide.</p>
-        <dl class="case-meta">
-          <div><dt>My role</dt><dd>Research, product and interaction design, and the build in Next.js, TypeScript and the Claude API, with an AI coding agent</dd></div>
-          <div><dt>Research</dt><dd>My own saving habits, a market check of 7 apps and a survey of 20 people, including students</dd></div>
-          <div><dt>Built</dt><dd>A live app, 166 unit tests and 540 end-to-end checks</dd></div>
-          <div><dt>Status</dt><dd>Working demo, started November 2026 as a product design challenge · usability testing with 10 people in December</dd></div>
+        <div class="case-status">
+          <span class="status s-app">Working app</span>
+          <p class="tested"><b>Tested:</b> usability testing with 10 people in December · a survey of 20 people, including students · 166 unit tests and 540 end-to-end checks</p>
+        </div>
+        <dl class="case-meta five">
+          <div><dt>Role</dt><dd>Research, product and interaction design, and the build</dd></div>
+          <div><dt>Team</dt><dd>Solo</dd></div>
+          <div><dt>Timeline</dt><dd>Nov 2026–Dec 2026</dd></div>
+          <div><dt>Tools</dt><dd>Next.js, TypeScript, Claude API, Claude Code</dd></div>
+          <div><dt>Links</dt><dd><a href="https://gonnaai.vercel.app/" target="_blank" rel="noopener">Live app<span aria-hidden="true"> ↗</span><span class="vh"> (opens in a new tab)</span></a><br><a href="https://github.com/Priyanshunada04/gonna" target="_blank" rel="noopener">GitHub<span aria-hidden="true"> ↗</span><span class="vh"> (opens in a new tab)</span></a></dd></div>
         </dl>
+        <div class="callouts">
+          <div class="callout">
+            <h2 class="h4">Key decision</h2>
+            <p><strong>The human decides; the AI remembers.</strong> The AI reads, suggests and reminds. It never schedules, moves or deletes a plan without a tap.</p>
+          </div>
+          <div class="callout result">
+            <h2 class="h4">Result</h2>
+            <p>Started in November 2026 as a product design challenge; now a working demo, live on the web, with 166 unit tests and 540 end-to-end checks, all passing. Research so far: my own saving habits, a market check of 7 apps and a survey of 20 people, including students.</p>
+          </div>
+        </div>
       </div>
 
       <figure class="shot" style="view-transition-name:m-gonna">
         <div class="strip" tabindex="0" role="region" aria-label="Gonna screens, scroll sideways to see all seven">
-          <img src="../../assets/gonna-flow.jpg" width="2578" height="762" loading="lazy" alt="Seven Gonna phone screens, left to right: the When do you want to go? step with suggested times such as Today 8 AM, free until 1 PM; the Check the details screen, where only the name Butter &amp; Crumble was read from the reel, with its source quote, and type, area, hours, cost and dates are marked Not found; a 7:35 AM lock screen notification asking Butter &amp; Crumble this morning? and noting you're free until 1 PM; the moment card with Going, Next week and Not anymore; an 8 PM check-in asking Did you make it to Butter &amp; Crumble?; a Still want it? screen after a plan was moved 3 times, with Keep and Let it go side by side; and a schedule-conflict card asking whether to move a plan that now clashes with a midterm, with Move and Keep my time.">
+          <picture><source type="image/avif" srcset="../../assets/gonna-flow-1289.avif 1289w, ../../assets/gonna-flow-2578.avif 2578w" sizes="(max-width: 820px) 1150px, 1489px"><source type="image/webp" srcset="../../assets/gonna-flow-1289.webp 1289w, ../../assets/gonna-flow-2578.webp 2578w" sizes="(max-width: 820px) 1150px, 1489px"><img decoding="async" src="../../assets/gonna-flow.jpg" width="2578" height="762" loading="lazy" alt="Seven Gonna phone screens, left to right: the When do you want to go? step with suggested times such as Today 8 AM, free until 1 PM; the Check the details screen, where only the name Butter &amp; Crumble was read from the reel, with its source quote, and type, area, hours, cost and dates are marked Not found; a 7:35 AM lock screen notification asking Butter &amp; Crumble this morning? and noting you're free until 1 PM; the moment card with Going, Next week and Not anymore; an 8 PM check-in asking Did you make it to Butter &amp; Crumble?; a Still want it? screen after a plan was moved 3 times, with Keep and Let it go side by side; and a schedule-conflict card asking whether to move a plan that now clashes with a midterm, with Move and Keep my time."></picture>
         </div>
         <figcaption>From save to follow-through: one question when you save, what the AI read and where it read it, then the plan comes back when you're deciding. Demo data: a made-up student's week, and a stand-in AI reply in the app's real format. Scroll sideways to see every screen.</figcaption>
       </figure>
@@ -103,7 +116,7 @@
           </div>
 
           <div class="panel wide" role="tabpanel" id="panel-gn-when" aria-labelledby="tab-gn-when">
-            <figure class="feature-img"><img src="../../assets/gonna-when.jpg" width="1600" height="1130" loading="lazy" alt="Three screens: the When do you want to go? step for a shared reel, with suggested times Today 8 AM free until 1 PM, Tomorrow 8 AM free until 10 AM and Tue 10:30 AM free until 12:30 PM, plus This weekend and Someday; a confirmation reading Saved for Sun, Nov 15, 8 AM, I'll check in at 7:30 AM, with optional ways to add a screenshot or a name; and Home with Butter &amp; Crumble listed first under Coming up."></figure>
+            <figure class="feature-img"><picture><source type="image/avif" srcset="../../assets/gonna-when-800.avif 800w, ../../assets/gonna-when-1600.avif 1600w" sizes="(max-width: 820px) 100vw, 640px"><source type="image/webp" srcset="../../assets/gonna-when-800.webp 800w, ../../assets/gonna-when-1600.webp 1600w" sizes="(max-width: 820px) 100vw, 640px"><img decoding="async" src="../../assets/gonna-when.jpg" width="1600" height="1130" loading="lazy" alt="Three screens: the When do you want to go? step for a shared reel, with suggested times Today 8 AM free until 1 PM, Tomorrow 8 AM free until 10 AM and Tue 10:30 AM free until 12:30 PM, plus This weekend and Someday; a confirmation reading Saved for Sun, Nov 15, 8 AM, I'll check in at 7:30 AM, with optional ways to add a screenshot or a name; and Home with Butter &amp; Crumble listed first under Coming up."></picture></figure>
             <div class="prose">
               <p class="panel-title">Saving stays almost as fast as tapping save</p>
               <p>The plan exists after one tap. Details are optional and come afterwards, because the decision is what gets lost, not the bakery's hours.</p>
@@ -113,7 +126,7 @@
           </div>
 
           <div class="panel wide" role="tabpanel" id="panel-gn-read" aria-labelledby="tab-gn-read">
-            <figure class="feature-img"><img src="../../assets/gonna-read.jpg" width="1600" height="1130" loading="lazy" alt="Three screens: a shared reel captioned Butter &amp; Crumble: honest review over a box of pastries; the Let Gonna fill in the details step with the screenshot added; and the Check the details screen, where the name Butter &amp; Crumble shows its source, BUTTER &amp; CRUMBLE: honest review, while type, area, hours, cost and dates each say Not found, add it or skip."></figure>
+            <figure class="feature-img"><picture><source type="image/avif" srcset="../../assets/gonna-read-800.avif 800w, ../../assets/gonna-read-1600.avif 1600w" sizes="(max-width: 820px) 100vw, 640px"><source type="image/webp" srcset="../../assets/gonna-read-800.webp 800w, ../../assets/gonna-read-1600.webp 1600w" sizes="(max-width: 820px) 100vw, 640px"><img decoding="async" src="../../assets/gonna-read.jpg" width="1600" height="1130" loading="lazy" alt="Three screens: a shared reel captioned Butter &amp; Crumble: honest review over a box of pastries; the Let Gonna fill in the details step with the screenshot added; and the Check the details screen, where the name Butter &amp; Crumble shows its source, BUTTER &amp; CRUMBLE: honest review, while type, area, hours, cost and dates each say Not found, add it or skip."></picture></figure>
             <div class="prose">
               <p class="panel-title">Not found beats a good guess</p>
               <p>The AI reads a screenshot of the reel and returns strict JSON: each field with the exact words it relied on, copied word for word, or empty with zero confidence.</p>
@@ -123,7 +136,7 @@
           </div>
 
           <div class="panel wide" role="tabpanel" id="panel-gn-moment" aria-labelledby="tab-gn-moment">
-            <figure class="feature-img"><img src="../../assets/gonna-moment.jpg" width="1600" height="1130" loading="lazy" alt="Two dark screens: a 7:35 AM lock screen with a Gonna notification reading Butter &amp; Crumble this morning? You saved this today, you're free until 1 PM; and the moment card for Butter &amp; Crumble showing when it is, free until 1 PM, a link to the original reel, and three choices: Going, Next week and Not anymore."></figure>
+            <figure class="feature-img"><picture><source type="image/avif" srcset="../../assets/gonna-moment-800.avif 800w, ../../assets/gonna-moment-1600.avif 1600w" sizes="(max-width: 820px) 100vw, 640px"><source type="image/webp" srcset="../../assets/gonna-moment-800.webp 800w, ../../assets/gonna-moment-1600.webp 1600w" sizes="(max-width: 820px) 100vw, 640px"><img decoding="async" src="../../assets/gonna-moment.jpg" width="1600" height="1130" loading="lazy" alt="Two dark screens: a 7:35 AM lock screen with a Gonna notification reading Butter &amp; Crumble this morning? You saved this today, you're free until 1 PM; and the moment card for Butter &amp; Crumble showing when it is, free until 1 PM, a link to the original reel, and three choices: Going, Next week and Not anymore."></picture></figure>
             <div class="prose">
               <p class="panel-title">Sunday morning, not Monday night</p>
               <p>The plan comes back 30 minutes before its time, with what you need to decide: how long you're free, and the original reel.</p>
@@ -133,7 +146,7 @@
           </div>
 
           <div class="panel wide" role="tabpanel" id="panel-gn-out" aria-labelledby="tab-gn-out">
-            <figure class="feature-img"><img src="../../assets/gonna-outcome.jpg" width="1600" height="1130" loading="lazy" alt="Two screens: an 8:05 PM check-in asking Did you make it to Butter &amp; Crumble?, saying no guilt either way, with Yes, Not this time and Not now; and a screen reading You've moved this 3 times. Still want it?, with Keep and Let it go side by side and a note that letting go is fine."></figure>
+            <figure class="feature-img"><picture><source type="image/avif" srcset="../../assets/gonna-outcome-800.avif 800w, ../../assets/gonna-outcome-1600.avif 1600w" sizes="(max-width: 820px) 100vw, 640px"><source type="image/webp" srcset="../../assets/gonna-outcome-800.webp 800w, ../../assets/gonna-outcome-1600.webp 1600w" sizes="(max-width: 820px) 100vw, 640px"><img decoding="async" src="../../assets/gonna-outcome.jpg" width="1600" height="1130" loading="lazy" alt="Two screens: an 8:05 PM check-in asking Did you make it to Butter &amp; Crumble?, saying no guilt either way, with Yes, Not this time and Not now; and a screen reading You've moved this 3 times. Still want it?, with Keep and Let it go side by side and a note that letting go is fine."></picture></figure>
             <div class="prose">
               <p class="panel-title">Letting go counts as done</p>
               <p>At 8 PM on the plan's day, Gonna asks whether you went. The answer is something to learn from, not a score.</p>
@@ -143,7 +156,7 @@
           </div>
 
           <div class="panel wide" role="tabpanel" id="panel-gn-week" aria-labelledby="tab-gn-week">
-            <figure class="feature-img"><img src="../../assets/gonna-week.jpg" width="1600" height="1130" loading="lazy" alt="Three My week screens: a prompt to tell your week the way you'd say it to a friend, with a large microphone button and an option to type instead; Here's what I heard, a week grid with a made-up student's classes, shifts, gym and study blocks; and a schedule-conflict card saying SFMOMA student night clashes with Midterm, Move to Today 5 PM?, with Move and Keep my time."></figure>
+            <figure class="feature-img"><picture><source type="image/avif" srcset="../../assets/gonna-week-800.avif 800w, ../../assets/gonna-week-1600.avif 1600w" sizes="(max-width: 820px) 100vw, 640px"><source type="image/webp" srcset="../../assets/gonna-week-800.webp 800w, ../../assets/gonna-week-1600.webp 1600w" sizes="(max-width: 820px) 100vw, 640px"><img decoding="async" src="../../assets/gonna-week.jpg" width="1600" height="1130" loading="lazy" alt="Three My week screens: a prompt to tell your week the way you'd say it to a friend, with a large microphone button and an option to type instead; Here's what I heard, a week grid with a made-up student's classes, shifts, gym and study blocks; and a schedule-conflict card saying SFMOMA student night clashes with Midterm, Move to Today 5 PM?, with Move and Keep my time."></picture></figure>
             <div class="prose">
               <p class="panel-title">It asks before it moves anything</p>
               <p>You tell Gonna your week once, by voice or typing, the way you'd tell a friend. The AI turns it into a schedule and asks at most one question when something is unclear.</p>
@@ -187,6 +200,17 @@
         <div class="limits">
           <p><strong>What exists and what doesn't.</strong> The live app runs on a demo clock that starts on a Sunday morning, so the whole loop can be shown in a few minutes; real-time mode and phone calendar reminders are being built now. Plans live on one device, with no accounts. Instagram has no public API for saved posts, so Gonna works from the shared link and an optional screenshot. The AI's confidence score is its own estimate, not a calibrated probability. So far the research is my own habits and a market check. The survey of 20 people, including students, and a usability test with 10 people are this month's work, and their results will be added here, including what didn't work.</p>
         </div>
+        <!-- DRAFT: "What I learned" bullets are placeholders to be rewritten by Priyanshu before this page goes to production. -->
+        <div class="decisions">
+          <h2 class="h4">What I learned</h2>
+          <p class="draft-note">Draft copy · to be rewritten in my own words</p>
+          <ol class="dlist">
+            <li><b>Keep the person in charge of their week.</b><span>DRAFT: The AI reads, suggests and reminds, but never moves a plan without a tap. That boundary shaped the rest of the design.</span></li>
+            <li><b>An empty field beats a confident guess.</b><span>DRAFT: "Not found" means more typing now and then, but it is why the rest of the answers can be trusted.</span></li>
+            <li><b>Tests are part of the design.</b><span>DRAFT: Having the AI write tests, then break the code on purpose, showed which promises in the design the build actually keeps.</span></li>
+          </ol>
+        </div>
+
         <div class="links">
           <a class="btn btn-a" href="https://gonnaai.vercel.app/" target="_blank" rel="noopener">Try the live app <span class="arr" aria-hidden="true">→</span></a>
           <a class="btn btn-o" href="https://github.com/Priyanshunada04/gonna" target="_blank" rel="noopener">Code on GitHub</a>
