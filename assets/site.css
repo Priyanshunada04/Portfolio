@@ -188,8 +188,8 @@ footer{border-top:1px solid var(--border)}
 
 /* Motion: only when the visitor hasn't asked for less */
 @media (prefers-reduced-motion:no-preference){
-  .hero .label,.hero .h1,.hero-sub,.hero-cta,.facts{animation:rise 0.9s var(--ease) both}
-  .hero .h1{animation-delay:0.08s}.hero-sub{animation-delay:0.18s}.hero-cta{animation-delay:0.28s}.facts{animation-delay:0.4s}
+  .hero .label,.hero-sub,.hero-cta,.facts{animation:rise 0.9s var(--ease) both}
+  .hero-sub{animation-delay:0.18s}.hero-cta{animation-delay:0.28s}.facts{animation-delay:0.4s}
   .h1 em{background:linear-gradient(var(--accent),var(--accent)) 0 92%/0 2px no-repeat;animation:underline 0.9s var(--ease) 0.9s forwards}
   @keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
   @keyframes underline{to{background-size:100% 2px}}
