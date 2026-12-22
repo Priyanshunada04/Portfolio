@@ -415,6 +415,7 @@ footer{border-top:1px solid var(--border)}
 .kd-title{font-family:var(--serif);font-weight:400;font-size:1.6rem;line-height:1.2;margin-bottom:.8rem}
 .kd-title span{display:block;font-family:var(--mono);font-size:.75rem;letter-spacing:.08em;color:var(--accent);margin-bottom:.4rem;text-transform:uppercase}
 .kd figure{margin:0}
+.kd:has(> figure[hidden]){grid-template-columns:minmax(0,1fr)}
 .kd figcaption{font-size:.85rem;color:var(--t3);margin-top:.7rem}
 @media (max-width:820px){.kd{grid-template-columns:1fr;gap:1.4rem}}
 
